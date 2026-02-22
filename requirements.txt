@@ -1,0 +1,5 @@
+streamlit
+groq
+pymongo
+python-dotenv
+gtts
